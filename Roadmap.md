@@ -8,4 +8,5 @@ In our first milestone we will add features for:
 Milestone 2
 -----------
 In our second milestone we will add features for:
+* Resolving "linktos"
 * Handling projections
