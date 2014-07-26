@@ -3,6 +3,7 @@ use EventStore\EventStore;
 use EventStore\StreamDeletion;
 
 $es = new EventStore('http://127.0.0.1:2113');
+
 // soft delete
 $es->deleteStream('StreamName', StreamDeletion::SOFT);
 
