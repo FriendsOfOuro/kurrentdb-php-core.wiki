@@ -1,3 +1,5 @@
+Connecting to EventStore
+------------------------
 ```php
 use EventStore\EventStore;
 use EventStore\WritableEvent;
@@ -20,7 +22,7 @@ Writing an array of events
 ```php
 $events = new WritableEventCollection([
     WritableEvent::newInstance('SomethingHappened', ['foo' => 'bar']),
-    WritableEvent::newInstance('SomethingElseHappened', ['fizz' => 'bu<<']),
+    WritableEvent::newInstance('SomethingElseHappened', ['fizz' => 'buzz']),
 ]);
 $es->writeToStream('StreamName', $events);
 ```
