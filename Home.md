@@ -2,7 +2,7 @@ Welcome to the PHP EventStore client wiki!
 
 Documentation
 -------------
-* [[Getting Started]]
+* [[Getting started]]
 * [[Writing to a stream]]
 * [[Reading from a stream]]
 * [[Running tests]]
