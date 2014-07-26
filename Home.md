@@ -4,6 +4,6 @@ Documentation
 -------------
 * [[Getting started]]
 * [[Writing to a stream]]
-* [[Reading from a stream]]
+* [[Navigating a stream]]
 * [[Deleting a stream]]
 * [[Running tests]]
