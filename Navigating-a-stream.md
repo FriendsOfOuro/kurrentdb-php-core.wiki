@@ -11,6 +11,7 @@ $rel = LinkRelation::PREVIOUS();
 do {
     foreach ($feed->getEntries() as $entry) {
         $event = $es->readEvent($entry->getEventUrl());
+        $type = $entry->getType();
     }
 } while ($feed->hasLink($rel) && ($feed = $es->navigateStreamFeed($feed, $rel)));
 
