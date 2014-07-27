@@ -13,6 +13,6 @@ do {
         $event = $es->readEvent($entry->getEventUrl());
         $type = $entry->getType();
     }
-} while ($feed->hasLink($rel) && ($feed = $es->navigateStreamFeed($feed, $rel)));
+} while (null !== ($feed = $es->navigateStreamFeed($feed, $rel)));
 
 ```
