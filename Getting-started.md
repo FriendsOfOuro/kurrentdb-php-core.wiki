@@ -13,7 +13,7 @@ Connecting to EventStore is simple, just create a new EventStore object
 ```php
 use EventStore\EventStore;
 
-$es = new EventStore('http://127.0.0.1:2113/');
+$es = new EventStore('http://127.0.0.1:2113');
 ```
 
 If the connection fails a `EventStore\Exception\ConnectionFailedException` will be thrown.

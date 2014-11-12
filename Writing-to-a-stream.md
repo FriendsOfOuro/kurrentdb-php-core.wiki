@@ -5,7 +5,7 @@ use EventStore\EventStore;
 use EventStore\WritableEvent;
 use EventStore\WritableEventColection;
 
-$es = new EventStore('http://127.0.0.1:2113/');
+$es = new EventStore('http://127.0.0.1:2113');
 ```
 
 Writing a single event
