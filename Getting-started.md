@@ -2,7 +2,13 @@ PHP EventStore client is available on [packagist](https://packagist.org/packages
 we recommend you to install it using [composer](https://getcomposer.org/):
 
 ```
-composer require dbellettini/eventstore-client "@dev"
+composer require dbellettini/eventstore-client "~0.6"
+```
+
+To work out of the box you will also need to require Guzzle 6.x
+
+```
+composer require guzzlehttp/guzzle "~6.0"
 ```
 
 Connecting to EventStore
