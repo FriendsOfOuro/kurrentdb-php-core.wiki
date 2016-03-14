@@ -5,10 +5,10 @@ use EventStore\StreamDeletion;
 $es = new EventStore('http://127.0.0.1:2113');
 
 // soft delete
-$es->deleteStream('StreamName', StreamDeletion::SOFT);
+$es->deleteStream('StreamName', StreamDeletion::SOFT());
 
 // hard delete
-$es->deleteStream('StreamName', StreamDeletion::HARD);
+$es->deleteStream('StreamName', StreamDeletion::HARD());
 ```
 
 Differences between soft and hard delete
